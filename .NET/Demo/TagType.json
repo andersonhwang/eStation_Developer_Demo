@@ -260,8 +260,8 @@
   },
   {
     "Code": "A1",
-    "Height": 1200,
-    "Width": 1600,
+    "Height": 1600,
+    "Width": 1200,
     "Size": 1330,
     "Color": 9
   },
@@ -278,5 +278,26 @@
     "Width": 1120,
     "Size": 970,
     "Color": 9
+  },
+  {
+    "Code": "71",
+    "Height": 200,
+    "Width": 200,
+    "Size": 154,
+    "Color": 3
+  },
+  {
+    "Code": "94",
+    "Height": 144,
+    "Width": 296,
+    "Size": 260,
+    "Color": 7
+  },
+  {
+    "Code": "8D",
+    "Height": 144,
+    "Width": 200,
+    "Size": 130,
+    "Color": 7
   }
 ]

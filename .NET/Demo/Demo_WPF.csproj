@@ -7,10 +7,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <Title>eStation_Developer_Demo</Title>
-    <Version>1.0.8</Version>
-    <Authors>Anderson H</Authors>
+    <Version>1.0.9</Version>
+    <Authors>Huang Hai Peng</Authors>
     <Description>Demo for eStatoion developer edtion</Description>
-    <Copyright>Suzhou ETAG Technology, 2025</Copyright>
+    <Copyright>AndersonH, 2025-2026</Copyright>
     <RepositoryUrl></RepositoryUrl>
     <RepositoryType></RepositoryType>
     <PackageTags></PackageTags>
